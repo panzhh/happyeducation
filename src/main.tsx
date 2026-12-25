@@ -8,6 +8,7 @@ import { Layout } from './components/Layout'
 import { About } from './pages/About'
 import { Contact } from './pages/Contact'
 import { Courses } from './pages/Courses'
+import { Gallery } from './pages/Gallery'
 import { Home } from './pages/Home'
 import { NotFound } from './pages/NotFound'
 import { ProgramPage } from './pages/ProgramPage'
@@ -20,6 +21,7 @@ createRoot(document.getElementById('root')!).render(
           <Route index element={<Home />} />
           <Route path="programs/:slug" element={<ProgramPage />} />
           <Route path="courses" element={<Courses />} />
+          <Route path="gallery" element={<Gallery />} />
           <Route path="about" element={<About />} />
           <Route path="contact" element={<Contact />} />
           <Route path="*" element={<NotFound />} />

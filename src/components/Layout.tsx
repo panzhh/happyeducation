@@ -39,6 +39,7 @@ function Nav() {
           <NavLink key={p.slug} to={`/programs/${p.slug}`}>{p.brand}</NavLink>
         ))}
         <NavLink to="/courses">Courses</NavLink>
+        <NavLink to="/gallery">Gallery</NavLink>
         <NavLink to="/about">About</NavLink>
         <Link to="/contact" className="nav-cta">Get started</Link>
       </nav>
@@ -67,6 +68,7 @@ function Footer() {
           <div>
             <h2>Families</h2>
             <Link to="/courses">Courses</Link>
+            <Link to="/gallery">Gallery</Link>
             <Link to="/#grades">Find a level</Link>
             <Link to="/#questions">Questions</Link>
             <Link to="/about">About</Link>
