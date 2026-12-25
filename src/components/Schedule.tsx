@@ -1,12 +1,14 @@
 import { coursesFor } from '../data/courses'
 import { navPrograms } from '../data/programs'
 import { CourseList } from './CourseList'
+import { Intro } from './Intro'
 
 export function Schedule() {
   return (
-    <div className="schedule" id="courses">
+    <div className="schedule">
       <div className="wrap">
-        <nav className="jump" aria-label="Course categories">
+        <Intro />
+        <nav className="jump" id="courses" aria-label="Course categories">
           {navPrograms.map((p) => (
             <a key={p.slug} href={`#${p.slug}-courses`} data-subject={p.slug}>{p.icon} {p.name} ({coursesFor(p.slug).length})</a>
           ))}

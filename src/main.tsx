@@ -5,7 +5,6 @@ import '@fontsource/fredoka-one/index.css'
 import '@fontsource-variable/nunito'
 import './styles.css'
 import { Layout } from './components/Layout'
-import { About } from './pages/About'
 import { Contact } from './pages/Contact'
 import { Gallery } from './pages/Gallery'
 import { Home } from './pages/Home'
@@ -21,7 +20,7 @@ createRoot(document.getElementById('root')!).render(
           <Route path="programs/:slug" element={<ProgramPage />} />
           <Route path="courses" element={<Navigate to="/" replace />} />
           <Route path="gallery" element={<Gallery />} />
-          <Route path="about" element={<About />} />
+          <Route path="about" element={<Navigate to="/" replace />} />
           <Route path="contact" element={<Contact />} />
           <Route path="*" element={<NotFound />} />
         </Route>

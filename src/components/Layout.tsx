@@ -39,7 +39,6 @@ function Nav() {
           <NavLink key={p.slug} to={`/programs/${p.slug}`}>{p.brand}</NavLink>
         ))}
         <NavLink to="/gallery">Gallery</NavLink>
-        <NavLink to="/about">About</NavLink>
         <Link to="/contact" className="nav-cta">Get started</Link>
       </nav>
       <button className="menu-btn" aria-expanded={menuOpen} aria-controls="site-menu" onClick={() => setMenuOpen(!menuOpen)}>
@@ -70,7 +69,6 @@ function Footer() {
             <Link to="/gallery">Gallery</Link>
             <Link to="/#grades">Find a class</Link>
             <Link to="/#questions">Questions</Link>
-            <Link to="/about">About</Link>
             <Link to="/contact">Contact</Link>
           </div>
         </div>

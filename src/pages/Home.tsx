@@ -21,11 +21,6 @@ export function Home() {
   return (
     <>
       <title>HappyEducation | Weekend reading, math, programming and research classes</title>
-      <section className="page-head wrap">
-        <p className="label">Spring 2027 · Grades 1–11</p>
-        <h1>Weekend classes for <span className="mark">curious kids.</span></h1>
-        <p className="lede">Reading, math, programming and research, starting January 23, 2027. Students in grades 1–6 can take both language arts and math in one morning.</p>
-      </section>
       <Schedule />
 
       <section className="section wrap" id="programs">
