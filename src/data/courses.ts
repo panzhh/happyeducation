@@ -95,18 +95,6 @@ export const courses: Course[] = [
     text: "Strengthen core math skills and build the confidence to tackle more challenging problems. Students deepen their understanding of fractions, decimals, ratios, and percentages, explore early algebra and geometry, and sharpen mental math and number sense. Through engaging word problems and logic puzzles, they learn to reason step by step and explain their thinking, building a solid foundation for middle school math and math competitions.",
   },
   {
-    id: "introduction-to-python",
-    name: "Introduction to Python",
-    accent: ["#2DCB85", "#4A8FE2"],
-    icon: "🐍",
-    program: "programming",
-    level: "Beginner",
-    grades: [6, 9],
-    time: "Saturday · 12:00PM–2:00PM · Jan 23 – May 9, 2027",
-    price: "$1799",
-    text: "Start your coding journey with Python, one of the world's most popular and beginner-friendly programming languages. In this hands-on camp, we will cover the essentials: variables and data types, control flow (if/else, loops), functions, and core data structures (lists, dictionaries). Students finish by building a small real-world project like a quiz game or expense tracker, leaving with both foundational skills and something to show for it.",
-  },
-  {
     id: "python-beginner",
     name: "Python Beginner",
     accent: ["#2DCB85", "#4A8FE2"],
@@ -125,8 +113,8 @@ export const courses: Course[] = [
     icon: "🐍",
     program: "programming",
     level: "Beginner",
-    grades: [6, 9],
-    time: "Saturday · 12:00PM–2:00PM · Jan 23 – May 9, 2027",
+    grades: [7, 9],
+    time: "Saturday · 2:00PM–4:00PM · Jan 23 – May 9, 2027",
     price: "$1799",
     text: "Learn the fundamentals of Java programming through hands-on coding exercises and engaging projects. Students will explore variables, loops, conditionals, methods, arrays, and object-oriented programming while developing problem-solving and computational thinking skills. The course concludes with a final project that helps students apply their knowledge and gain confidence building real-world applications.",
   },
@@ -139,7 +127,7 @@ export const courses: Course[] = [
     level: "Intermediate",
     grades: [8, 10],
     time: "Saturday · 2:00PM–4:00PM · Jan 23 – May 9, 2027",
-    price: "$1799",
+    price: "$1999",
     note: "Python coding experience required",
     text: "Build on your Python foundation and start writing code like a real software developer. Students go deeper into functions and modules, object-oriented programming with classes, file handling, error handling, and working with external libraries and APIs. Along the way, they practice algorithmic thinking and debugging, then bring it all together in a multi-part final project such as a data-driven app or simple game, ready to showcase in a portfolio.",
   },
@@ -162,7 +150,7 @@ export const courses: Course[] = [
     icon: "🤖",
     program: "programming",
     level: "Advanced",
-    grades: [10, 11],
+    grades: [9, 11],
     time: "Saturday · 2:00PM–4:00PM · Jan 23 – May 9, 2027",
     price: "$2999",
     note: "Python coding experience required",
@@ -322,13 +310,13 @@ export const courses: Course[] = [
 
 export const coursesFor = (program: Slug) => courses.filter((c) => c.program === program)
 
-// The times a family can choose when enrolling, as on happyprogramming.net:
-// one fixed Saturday time for reading, math and Python Beginner, and four
-// weekend times for every other class.
+// The times a family can choose when enrolling: only the listed time for
+// reading, math, Python Beginner and Introduction to Java, and four weekend
+// times for every other class.
 export function slotsFor(c: Course) {
   const [day, hours] = c.time.split(' · ')
   const dates = c.time.slice(c.time.indexOf('Jan '))
-  const fixed = c.program === 'reading' || c.program === 'math' || c.id === 'python-beginner'
+  const fixed = c.program === 'reading' || c.program === 'math' || c.id === 'python-beginner' || c.id === 'introduction-to-java'
   const times = fixed
     ? [[day, hours.replace('–', ' – ')]]
     : ['Saturday', 'Sunday'].flatMap((d) => [[d, '2:00PM – 4:00PM'], [d, '4:00PM – 6:00PM']])

@@ -3,7 +3,6 @@ import { Art } from '../components/Art'
 import { CallToAction } from '../components/CallToAction'
 import { CourseList } from '../components/CourseList'
 import { ProgramCards } from '../components/ProgramCards'
-import { Sample } from '../components/Sample'
 import { coursesFor } from '../data/courses'
 import { instructors } from '../data/instructors'
 import { getProgram, programs } from '../data/programs'
@@ -34,15 +33,6 @@ export function ProgramPage() {
           </div>
         </section>
       ))}
-
-      <section className="section wrap try">
-        <div>
-          <p className="label">Try one</p>
-          <h2>A question to work on together.</h2>
-          <p className="muted">Take a guess first, then open the hint.</p>
-        </div>
-        <Sample key={program.slug} program={program} />
-      </section>
 
       <section className="section wrap">
         <h2>Other programs.</h2>
