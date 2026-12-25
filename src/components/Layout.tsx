@@ -39,7 +39,6 @@ function Nav() {
           <NavLink key={p.slug} to={`/programs/${p.slug}`}>{p.brand}</NavLink>
         ))}
         <NavLink to="/gallery">Gallery</NavLink>
-        <Link to="/contact" className="nav-cta">Get started</Link>
       </nav>
       <button className="menu-btn" aria-expanded={menuOpen} aria-controls="site-menu" onClick={() => setMenuOpen(!menuOpen)}>
         {menuOpen ? 'Close' : 'Menu'}
