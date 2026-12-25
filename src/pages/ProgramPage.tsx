@@ -1,4 +1,5 @@
 import { useParams } from 'react-router'
+import { Art } from '../components/Art'
 import { CallToAction } from '../components/CallToAction'
 import { CourseList } from '../components/CourseList'
 import { ProgramCards } from '../components/ProgramCards'
@@ -15,9 +16,9 @@ export function ProgramPage() {
   return (
     <>
       <title>{`${program.name} | HappyEducation`}</title>
-      <section className="class-band" id="classes">
+      <section className="class-band" id="classes" data-subject={program.slug}>
         <div className="wrap">
-          <h1>{program.brand}</h1>
+          <h1 className="brand-title">{program.brand} <Art slug={program.slug} /></h1>
           <CourseList courses={coursesFor(program.slug)} />
         </div>
       </section>

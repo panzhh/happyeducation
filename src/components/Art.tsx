@@ -41,7 +41,7 @@ const art: Record<Slug, { bg: string; scene: ReactNode }> = {
   },
   // A boat sailing across the pages of an open book.
   reading: {
-    bg: '#ffc2b3',
+    bg: '#ffc2dc',
     scene: (
       <g transform="translate(0 -20)">
         <circle cx="92" cy="104" r="26" fill={yellow} />

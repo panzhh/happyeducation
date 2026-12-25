@@ -43,8 +43,8 @@ export const programs: Program[] = [
     name: 'Programming',
     brand: 'Happy Programming',
     icon: '💻',
-    grades: 'Grades 6–10',
-    summary: 'Python, Java and an introduction to AI, from a first program to a finished project.',
+    grades: 'Grades 6–11',
+    summary: 'Python, Java and AI, from a first program to a finished project.',
     sample: {
       code: 'repeat 4 times:\n    forward 50\n    turn right 90°',
       prompt: 'This program draws a square. Which two numbers would you change to draw a triangle?',

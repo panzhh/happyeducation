@@ -21,6 +21,7 @@
   --gutter: 24px;
   --section: 96px;
 }
+[data-subject='reading'] { --subject: #ff6ba8; --subject-deep: #c01f6b; --subject-tint: #ffebf3; }
 [data-subject='math'] { --subject: #4a8fe2; --subject-deep: #2563b0; --subject-tint: #eaf3fd; }
 [data-subject='programming'] { --subject: #9b6bff; --subject-deep: #7040dc; --subject-tint: #f3edff; }
 [data-subject='research'] { --subject: #2dcb85; --subject-deep: #12734a; --subject-tint: #e6f9f0; }
@@ -63,8 +64,9 @@ p.label { margin-bottom: 18px; }
 .logo { font-family: var(--font-display); font-size: 1.55rem; color: var(--coral-deep); text-decoration: none; }
 .nav-links { display: flex; align-items: center; gap: 26px; font-weight: 700; white-space: nowrap; color: var(--muted); }
 .nav-links > a { text-decoration: none; transition: color .15s; }
-.nav-links > a:hover { color: var(--coral-deep); }
-.nav-links > a[aria-current] { color: var(--coral-deep); text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 8px; }
+.nav-links > a[data-subject], .nav-links > a:hover { color: var(--subject-deep); }
+.nav-links > a:hover { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 8px; }
+.nav-links > a[aria-current] { color: var(--subject-deep); text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 8px; }
 .menu-btn { display: none; min-height: 44px; padding: 10px 0; background: none; border: 0; font-weight: 800; color: var(--coral-deep); cursor: pointer; }
 
 .art { display: block; width: 100%; height: 100%; }
@@ -156,14 +158,16 @@ details p { color: var(--muted); }
 .intro-enroll button:active { transform: translateY(2px); box-shadow: 0 2px #c94530; }
 
 /* Courses */
+.brand-title { display: flex; align-items: center; gap: .35em; }
+.brand-title .art { flex: none; width: 1.5em; height: 1.5em; border-radius: .3em; }
 .jump { display: flex; flex-wrap: wrap; gap: 10px; }
 .jump a { padding: 8px 18px; border-radius: 50px; background: var(--subject-tint); color: var(--subject-deep); font-weight: 800; text-decoration: none; }
 .jump a:hover { background: var(--subject-deep); color: #fff; }
 /* .courses copies the card styles of happyprogramming.net exactly */
 .schedule, .class-band { padding-block: 56px var(--section); background: var(--surface); border-block: 2.5px solid var(--border); }
 .schedule, .class-band { padding-top: 128px; border-top: 0; }
-.class-band h1 { margin-bottom: 32px; }
-.schedule h2 { margin-bottom: 24px; }
+.class-band h1 { margin-bottom: 32px; color: var(--subject-deep); }
+.schedule h2 { margin-bottom: 24px; color: var(--subject-deep); }
 .schedule section { padding-top: 48px; }
 .courses { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; align-items: start; line-height: 1.6; }
 .courses li { padding: 28px; background: var(--card); border: 2.5px solid var(--border); border-radius: var(--radius-lg); overflow: hidden; transition: all .2s; }
@@ -295,7 +299,8 @@ form .subjects span { border-color: var(--control); }
 .footer-cols { display: flex; gap: 72px; }
 .footer-cols h2 { margin-bottom: 8px; font-size: 1.05rem; }
 .footer-cols a { display: block; padding: 5px 0; color: #c9c8d6; text-decoration: none; }
-.footer-cols a:hover { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+.footer-cols a[data-subject] { color: var(--subject); }
+.footer-cols a:hover, .footer-cols a[data-subject]:hover { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
 .footer-bottom { padding-top: 20px; border-top: 2px dashed #ffffff2e; font-size: .88rem; color: #a9a8ba; }
 
 /* The full navigation needs about 1150px */
@@ -333,6 +338,7 @@ form .subjects span { border-color: var(--control); }
 }
 
 @media (max-width: 600px) {
+  .brand-title { font-size: min(7.4vw, 2.4rem); }
   .intro-enroll { flex-direction: column; align-items: stretch; }
   .intro-enroll select { flex: none; }
   .courses li { padding: 22px; }

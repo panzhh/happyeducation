@@ -1,5 +1,6 @@
 import { coursesFor } from '../data/courses'
 import { navPrograms } from '../data/programs'
+import { Art } from './Art'
 import { CourseList } from './CourseList'
 import { Intro } from './Intro'
 
@@ -15,7 +16,7 @@ export function Schedule() {
         </nav>
         {navPrograms.map((p) => (
           <section key={p.slug} id={`${p.slug}-courses`} data-subject={p.slug}>
-            <h2>{p.brand}</h2>
+            <h2 className="brand-title">{p.brand} <Art slug={p.slug} /></h2>
             <CourseList courses={coursesFor(p.slug)} />
           </section>
         ))}

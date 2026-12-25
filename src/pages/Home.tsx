@@ -10,8 +10,8 @@ const questions = [
   { q: 'Which program should we start with?', a: 'Start with the subject your student needs most, or the one they are most excited about. If you’re not sure, tell us a little about them and we’ll suggest a starting point.' },
   { q: 'Can my student take more than one program?', a: 'Yes. The subjects support each other: reading helps with research, and math helps with programming. Choose as many as you like on the contact form.' },
   { q: 'What if my student is ahead or behind in school?', a: 'Grade levels are a guide. A student can be in one level for math and another for reading.' },
-  { q: 'Does my student need coding experience?', a: 'Not for Python Beginner, Introduction to Python or Introduction to Java. The advanced classes and Applied AI and Research expect some coding experience, which is listed with each class.' },
-  { q: 'Which grades are the research classes for?', a: 'The science fair projects are for grades 9–11, and Applied AI and Research is for grades 10–11.' },
+  { q: 'Does my student need coding experience?', a: 'Not for Python Beginner, Introduction to Python or Introduction to Java. Advanced Python and Applied AI and Project expect some Python experience.' },
+  { q: 'Which grades are the research classes for?', a: 'The science fair and research projects are for grades 9–11.' },
 ]
 
 export function Home() {

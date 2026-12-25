@@ -36,7 +36,7 @@ function Nav() {
       <Link to="/" className="logo">{site.name}</Link>
       <nav className={menuOpen ? 'nav-links open' : 'nav-links'} id="site-menu" aria-label="Main">
         {navPrograms.map((p) => (
-          <NavLink key={p.slug} to={`/programs/${p.slug}`}>{p.brand}</NavLink>
+          <NavLink key={p.slug} to={`/programs/${p.slug}`} data-subject={p.slug}>{p.brand}</NavLink>
         ))}
         <NavLink to="/gallery">Gallery</NavLink>
       </nav>
@@ -60,7 +60,7 @@ function Footer() {
         <div className="footer-cols">
           <div>
             <h2>Programs</h2>
-            {navPrograms.map((p) => <Link key={p.slug} to={`/programs/${p.slug}`}>{p.brand}</Link>)}
+            {navPrograms.map((p) => <Link key={p.slug} to={`/programs/${p.slug}`} data-subject={p.slug}>{p.brand}</Link>)}
           </div>
           <div>
             <h2>Families</h2>
