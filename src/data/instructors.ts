@@ -39,4 +39,14 @@ export const instructors: Instructor[] = [
       'Mr. Jason holds a Master’s degree in Computer Science from Georgetown University. He brings his technical knowledge and passion for technology to HappyEducation, teaching Python programming and artificial intelligence. His teaching focuses on computational thinking, hands-on coding, practical AI applications, and developing students’ ability to solve real-world problems through technology.',
     ],
   },
+  {
+    name: 'Dr. Pan',
+    role: 'Java Programming & AI Instructor',
+    program: 'programming',
+    photo: '/instructors/dr-pan.jpg',
+    bio: [
+      'Dr. Pan holds a Ph.D. in Computer Science and is a Computer Science and Engineering Researcher with extensive professional experience in software development, AI, and advanced computing technologies.',
+      'With a strong combination of academic research and industry experience, Dr. Pan brings real-world engineering expertise to HappyEducation. His teaching focuses on programming, algorithmic thinking, artificial intelligence, and hands-on software development, helping students build strong technical foundations, develop problem-solving skills, and prepare for future academic and technological challenges.',
+    ],
+  },
 ]
