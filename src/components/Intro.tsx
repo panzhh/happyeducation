@@ -8,10 +8,8 @@ export function Intro() {
   const [id, setId] = useState('')
   const navigate = useNavigate()
 
-  const enroll = () => {
-    const course = courses.find((c) => c.id === id)
-    if (course) navigate(`/contact?program=${course.program}&course=${course.id}`)
-  }
+  // With "View All Courses" still selected, go to the course list.
+  const enroll = () => navigate(id ? `/enroll/${id}` : '/#courses')
 
   return (
     <div className="intro">
@@ -28,7 +26,7 @@ export function Intro() {
             </optgroup>
           ))}
         </select>
-        <button type="button" disabled={!id} onClick={enroll}>Enroll →</button>
+        <button type="button" onClick={enroll}>Enroll →</button>
       </div>
     </div>
   )

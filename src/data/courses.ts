@@ -14,6 +14,8 @@ export type Course = {
   /** Flyer shown in place of the text card. */
   poster?: string
   text: string
+  /** Gradient on the enrollment page. */
+  accent: [string, string]
 }
 
 // Every class on the site. All but Python Beginner are copied word for word
@@ -23,6 +25,7 @@ export const courses: Course[] = [
   {
     id: "reading-writing-language-arts-i",
     name: "Reading, Writing & Language Arts I",
+    accent: ["#FF6BA8", "#FF9F1C"],
     icon: "📚",
     program: "reading",
     level: "Beginner",
@@ -34,6 +37,7 @@ export const courses: Course[] = [
   {
     id: "reading-writing-language-arts-ii",
     name: "Reading, Writing & Language Arts II",
+    accent: ["#9B6BFF", "#FF9F1C"],
     icon: "📚",
     program: "reading",
     level: "Beginner",
@@ -45,6 +49,7 @@ export const courses: Course[] = [
   {
     id: "reading-writing-language-arts-iii",
     name: "Reading, Writing & Language Arts III",
+    accent: ["#FF9F1C", "#FF6BA8"],
     icon: "📚",
     program: "reading",
     level: "Beginner",
@@ -56,6 +61,7 @@ export const courses: Course[] = [
   {
     id: "math-enhancement-i",
     name: "Math Enhancement I",
+    accent: ["#2DCB85", "#FF9F1C"],
     icon: "➗",
     program: "math",
     level: "Beginner",
@@ -67,6 +73,7 @@ export const courses: Course[] = [
   {
     id: "math-enhancement-ii",
     name: "Math Enhancement II",
+    accent: ["#FF9F1C", "#4A8FE2"],
     icon: "➗",
     program: "math",
     level: "Beginner",
@@ -78,6 +85,7 @@ export const courses: Course[] = [
   {
     id: "math-enhancement-iii",
     name: "Math Enhancement III",
+    accent: ["#4A8FE2", "#2DCB85"],
     icon: "➗",
     program: "math",
     level: "Beginner",
@@ -89,6 +97,7 @@ export const courses: Course[] = [
   {
     id: "introduction-to-python",
     name: "Introduction to Python",
+    accent: ["#2DCB85", "#4A8FE2"],
     icon: "🐍",
     program: "programming",
     level: "Beginner",
@@ -100,6 +109,7 @@ export const courses: Course[] = [
   {
     id: "python-beginner",
     name: "Python Beginner",
+    accent: ["#2DCB85", "#4A8FE2"],
     icon: "🐍",
     program: "programming",
     level: "Beginner",
@@ -111,6 +121,7 @@ export const courses: Course[] = [
   {
     id: "introduction-to-java",
     name: "Introduction to Java",
+    accent: ["#4A8FE2", "#9B6BFF"],
     icon: "🐍",
     program: "programming",
     level: "Beginner",
@@ -122,6 +133,7 @@ export const courses: Course[] = [
   {
     id: "advanced-python",
     name: "Advanced Python",
+    accent: ["#2DCB85", "#9B6BFF"],
     icon: "🐍",
     program: "programming",
     level: "Intermediate",
@@ -134,6 +146,7 @@ export const courses: Course[] = [
   {
     id: "advanced-java",
     name: "Advanced Java",
+    accent: ["#4A8FE2", "#FF6BA8"],
     icon: "☕",
     program: "programming",
     level: "Intermediate",
@@ -146,6 +159,7 @@ export const courses: Course[] = [
   {
     id: "introduction-to-ai",
     name: "Introduction to AI",
+    accent: ["#2DCB85", "#4A8FE2"],
     icon: "🌐",
     program: "programming",
     level: "Intermediate",
@@ -157,6 +171,7 @@ export const courses: Course[] = [
   {
     id: "applied-ai-and-research",
     name: "Applied AI and Research",
+    accent: ["#FF6B4A", "#FF6BA8"],
     icon: "🤖",
     program: "research",
     level: "Advanced",
@@ -170,6 +185,7 @@ export const courses: Course[] = [
     id: "ai-for-biology-bioinformatics-and-biomedicine",
     poster: "/posters/biology.webp",
     name: "AI for Biology, Bioinformatics and Biomedicine",
+    accent: ["#9B6BFF", "#FF6BA8"],
     icon: "🧬",
     program: "research",
     level: "Advanced",
@@ -184,6 +200,7 @@ export const courses: Course[] = [
     id: "ai-for-clinic",
     poster: "/posters/clinic.webp",
     name: "AI for Clinic",
+    accent: ["#2DCB85", "#4A8FE2"],
     icon: "🩺",
     program: "research",
     level: "Advanced",
@@ -198,6 +215,7 @@ export const courses: Course[] = [
     id: "cyber-security-network-cloud-computing",
     poster: "/posters/cybersecurity.webp",
     name: "Cyber Security, Network & Cloud Computing",
+    accent: ["#1E3A8A", "#4A8FE2"],
     icon: "🔐",
     program: "research",
     level: "Advanced",
@@ -212,6 +230,7 @@ export const courses: Course[] = [
     id: "ai-for-economy-and-finance",
     poster: "/posters/economy.webp",
     name: "AI for Economy and Finance",
+    accent: ["#FF9F1C", "#2DCB85"],
     icon: "📈",
     program: "research",
     level: "Advanced",
@@ -226,6 +245,7 @@ export const courses: Course[] = [
     id: "ai-for-environmental-science-geographical-sciences",
     poster: "/posters/environmental.webp",
     name: "AI for Environmental Science, Geographical Sciences",
+    accent: ["#2DCB85", "#4A8FE2"],
     icon: "🌍",
     program: "research",
     level: "Advanced",
@@ -240,6 +260,7 @@ export const courses: Course[] = [
     id: "ai-and-music",
     poster: "/posters/music.webp",
     name: "AI and Music",
+    accent: ["#FF6BA8", "#2DCB85"],
     icon: "🎵",
     program: "research",
     level: "Advanced",
@@ -254,6 +275,7 @@ export const courses: Course[] = [
     id: "ai-innovations-in-neuroscience",
     poster: "/posters/neuroscience.webp",
     name: "AI Innovations in Neuroscience",
+    accent: ["#6D28D9", "#2DCB85"],
     icon: "🧠",
     program: "research",
     level: "Advanced",
@@ -268,6 +290,7 @@ export const courses: Course[] = [
     id: "ai-and-psychology",
     poster: "/posters/psychology.webp",
     name: "AI and Psychology",
+    accent: ["#2DCB85", "#9B6BFF"],
     icon: "💭",
     program: "research",
     level: "Advanced",
@@ -282,6 +305,7 @@ export const courses: Course[] = [
     id: "ai-in-public-health",
     poster: "/posters/public-health.webp",
     name: "AI in Public Health",
+    accent: ["#9B6BFF", "#4A8FE2"],
     icon: "🏥",
     program: "research",
     level: "Advanced",
@@ -296,6 +320,7 @@ export const courses: Course[] = [
     id: "ai-and-social-science",
     poster: "/posters/social-science.webp",
     name: "AI and Social Science",
+    accent: ["#FF9F1C", "#9B6BFF"],
     icon: "⚖️",
     program: "research",
     level: "Advanced",
@@ -310,8 +335,15 @@ export const courses: Course[] = [
 
 export const coursesFor = (program: Slug) => courses.filter((c) => c.program === program)
 
-// One-line description of a class, used to start the contact message.
-export function describeCourse(id: string | null) {
-  const c = courses.find((course) => course.id === id)
-  return c && `${c.name}, grades ${c.grades.join('–')} (${c.time})`
+// The times a family can choose when enrolling, as on happyprogramming.net:
+// one fixed Saturday time for reading, math and Python Beginner, and four
+// weekend times for every other class.
+export function slotsFor(c: Course) {
+  const [day, hours] = c.time.split(' · ')
+  const dates = c.time.slice(c.time.indexOf('Jan '))
+  const fixed = c.program === 'reading' || c.program === 'math' || c.id === 'python-beginner'
+  const times = fixed
+    ? [[day, hours.replace('–', ' – ')]]
+    : ['Saturday', 'Sunday'].flatMap((d) => [[d, '2:00PM – 4:00PM'], [d, '4:00PM – 6:00PM']])
+  return times.map(([label, time]) => ({ id: `${label} ${time}`, label, time, dates }))
 }

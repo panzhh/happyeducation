@@ -6,6 +6,7 @@ import '@fontsource-variable/nunito'
 import './styles.css'
 import { Layout } from './components/Layout'
 import { Contact } from './pages/Contact'
+import { Enroll } from './pages/Enroll'
 import { Gallery } from './pages/Gallery'
 import { Home } from './pages/Home'
 import { NotFound } from './pages/NotFound'
@@ -21,6 +22,7 @@ createRoot(document.getElementById('root')!).render(
           <Route path="courses" element={<Navigate to="/" replace />} />
           <Route path="gallery" element={<Gallery />} />
           <Route path="about" element={<Navigate to="/" replace />} />
+          <Route path="enroll/:id" element={<Enroll />} />
           <Route path="contact" element={<Contact />} />
           <Route path="*" element={<NotFound />} />
         </Route>

@@ -33,9 +33,12 @@ jobs:
       - name: Add a file for each route
         working-directory: dist
         run: |
-          mkdir -p programs
+          mkdir -p programs enroll
           for page in 404 about contact courses gallery programs/reading programs/math programs/programming programs/research; do
             cp index.html "$page.html"
+          done
+          for id in $(sed -n 's/^    id: "\(.*\)",$/\1/p' ../src/data/courses.ts); do
+            cp index.html "enroll/$id.html"
           done
       - uses: actions/upload-pages-artifact@v5
         with:

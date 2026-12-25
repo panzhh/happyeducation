@@ -35,7 +35,7 @@ function CardFoot({ course: c }: { course: Course }) {
   return (
     <div className="course-foot">
       <span>{c.onlinePrice ? `In-person ${c.price} · Online ${c.onlinePrice}` : `price: ${c.price}`}</span>
-      <Link to={`/contact?program=${c.program}&course=${c.id}`} aria-label={`Enroll in ${c.name}`}>Enroll →</Link>
+      <Link to={`/enroll/${c.id}`} aria-label={`Enroll in ${c.name}`}>Enroll →</Link>
     </div>
   )
 }
