@@ -1,5 +1,6 @@
 import { useState, type FormEvent } from 'react'
 import { useSearchParams } from 'react-router'
+import { describeCourse } from '../data/courses'
 import { gradeName, programs } from '../data/programs'
 import { site } from '../data/site'
 
@@ -26,6 +27,8 @@ export function Contact() {
 
   const gradeParam = params.get('grade')
   const defaultGrade = gradeParam && /^([0-9]|1[0-2])$/.test(gradeParam) ? gradeName(Number(gradeParam)) : ''
+
+  const course = describeCourse(params.get('course'))
 
   return (
     <>
@@ -60,7 +63,7 @@ export function Contact() {
           </fieldset>
           <label className="field">
             What are they working on? <small>Optional</small>
-            <textarea name="about" rows={5} />
+            <textarea name="about" rows={5} defaultValue={course && `We’re interested in ${course}.\n`} />
           </label>
           <button className="btn">Write the email →</button>
           <p className="form-note">This opens a draft in your email app. Nothing is sent until you send it.</p>

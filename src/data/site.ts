@@ -1,6 +1,6 @@
-// Organization details used across the site. Replace the email before launch:
+// Organization details used across the site. The email is public, and
 // the contact form addresses its message to it.
 export const site = {
   name: 'HappyEducation',
-  email: 'hello@example.com',
+  email: 'happyprogramming.us@gmail.com',
 }

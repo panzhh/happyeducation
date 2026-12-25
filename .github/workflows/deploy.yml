@@ -34,7 +34,7 @@ jobs:
         working-directory: dist
         run: |
           mkdir -p programs
-          for page in 404 about contact programs/reading programs/math programs/programming programs/research; do
+          for page in 404 about contact courses programs/reading programs/math programs/programming programs/research; do
             cp index.html "$page.html"
           done
       - uses: actions/upload-pages-artifact@v5

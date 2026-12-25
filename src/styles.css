@@ -163,6 +163,19 @@ details p { color: var(--muted); }
 .tags li { padding: 4px 13px; border-radius: 50px; background: var(--subject-tint); color: var(--subject-deep); font-size: .87rem; font-weight: 800; }
 #levels + .try, .try + .section:not(.faq) { padding-top: 0; }
 
+/* Course schedule */
+.schedule { display: grid; gap: 28px; padding-bottom: var(--section); }
+.schedule section { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 16px 36px; padding-top: 28px; border-top: 2px dashed var(--border); }
+.schedule h2 { font-size: 1.45rem; line-height: 1.35; }
+.schedule h2 span { display: block; font: 800 .95rem/1.6 var(--font-sans); color: var(--muted); }
+.schedule ul { display: grid; gap: 14px; }
+.schedule li { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 12px 20px; padding: 20px 26px; background: var(--card); border: 2.5px solid var(--border); border-radius: var(--radius-lg); }
+.schedule .icon { margin: 0; }
+.schedule h3 { font-size: 1.3rem; margin-bottom: 8px; }
+.schedule .label { margin: 0; }
+.schedule .more { padding: 9px 18px; text-decoration: none; }
+.schedule .more:hover { background: var(--subject-deep); color: #fff; }
+
 /* About, contact, not found */
 .page-head { padding-top: 148px; padding-bottom: 56px; }
 .page-head h1 { max-width: 900px; margin-bottom: 22px; }
@@ -201,13 +214,16 @@ form .subjects span { border-color: var(--control); }
 .footer-cols a:hover { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
 .footer-bottom { padding-top: 20px; border-top: 2px dashed #ffffff2e; font-size: .88rem; color: #a9a8ba; }
 
-/* The full navigation needs about 1080px */
-@media (max-width: 1100px) {
+/* The full navigation needs about 1170px */
+@media (max-width: 1190px) {
   .menu-btn { display: block; }
   .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: flex-start; gap: 8px; padding: 16px var(--gutter) 28px; background: var(--bg); border-bottom: 2.5px solid var(--border); max-height: calc(100dvh - 80px); overflow-y: auto; }
   .nav-links.open { display: flex; }
   .nav-links > a { padding: 10px 0; font-size: 1.1rem; }
   .nav-links .nav-cta { margin-top: 8px; }
+}
+
+@media (max-width: 1100px) {
   .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .levels > li { grid-template-columns: 90px minmax(0, 1fr); align-items: start; }
   .levels .tags { grid-column: 2; }
@@ -224,6 +240,7 @@ form .subjects span { border-color: var(--control); }
   .grades { grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 8px; }
   .grades span { height: 50px; font-size: 1.1rem; border-radius: 14px; }
   .page-head, .contact { padding-top: 120px; }
+  .schedule section { grid-template-columns: minmax(0, 1fr); }
 }
 
 @media (max-width: 600px) {
@@ -232,6 +249,8 @@ form .subjects span { border-color: var(--control); }
   .finder-list li, .levels > li { grid-template-columns: minmax(0, 1fr); }
   .levels > li { padding: 24px 22px; }
   .levels .tags { grid-column: 1; }
+  .schedule li { grid-template-columns: auto minmax(0, 1fr); padding: 20px; }
+  .schedule .more { grid-column: 1 / -1; text-align: center; }
   .sample, form { padding: 24px 20px; }
   .frame { max-width: calc(100% - 8px); }
 }
