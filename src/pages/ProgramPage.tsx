@@ -5,6 +5,7 @@ import { CourseList } from '../components/CourseList'
 import { ProgramCards } from '../components/ProgramCards'
 import { Sample } from '../components/Sample'
 import { coursesFor } from '../data/courses'
+import { instructors } from '../data/instructors'
 import { getProgram, programs } from '../data/programs'
 import { NotFound } from './NotFound'
 
@@ -22,6 +23,17 @@ export function ProgramPage() {
           <CourseList courses={coursesFor(program.slug)} />
         </div>
       </section>
+
+      {instructors.filter((i) => i.program === program.slug).map((i) => (
+        <section className="wrap instructor" key={i.name} data-subject={program.slug}>
+          <img src={i.photo} alt={i.name} width={720} height={720} loading="lazy" />
+          <div>
+            <p className="label">{i.role}</p>
+            <h2>Meet {i.name}</h2>
+            {i.bio.map((text) => <p key={text}>{text}</p>)}
+          </div>
+        </section>
+      ))}
 
       <section className="section wrap try">
         <div>
