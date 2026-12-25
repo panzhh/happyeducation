@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720">
+  <rect width="720" height="720" fill="#dac8ff"/>
+  <circle cx="360" cy="330" r="270" fill="#efe6ff"/>
+  <!-- code symbols and coffee cup -->
+  <g fill="none" stroke="#9b6bff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M112 150l-42 42 42 42M172 150l42 42-42 42"/>
+  </g>
+  <g fill="none" stroke="#1a1a2e" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M556 176h76v44a30 30 0 0 1-30 30h-16a30 30 0 0 1-30-30z" fill="#ff6b4a"/>
+    <path d="M632 188h12a18 18 0 0 1 0 36h-14"/>
+    <path d="M578 152c-10-14 10-20 0-36M608 152c-10-14 10-20 0-36"/>
+  </g>
+  <!-- shoulders and shirt -->
+  <path d="M96 720c6-122 78-178 176-196h176c98 18 170 74 176 196z" fill="#4a8fe2"/>
+  <path d="M300 470h120v74c-20 34-100 34-120 0z" fill="#e5ac80"/>
+  <path d="M296 510l-52 30 62 82 54-56zM424 510l52 30-62 82-54-56z" fill="#fffbf5"/>
+  <path d="M360 566v154" stroke="#2563b0" stroke-width="8"/>
+  <circle cx="378" cy="640" r="7" fill="#fffbf5"/><circle cx="378" cy="692" r="7" fill="#fffbf5"/>
+  <!-- head -->
+  <circle cx="220" cy="348" r="32" fill="#e5ac80"/><circle cx="500" cy="348" r="32" fill="#e5ac80"/>
+  <path d="M226 270c0-84 56-128 134-128s134 44 134 128v80c0 90-58 154-134 154s-134-64-134-154z" fill="#f6c69c"/>
+  <path d="M216 314c-20-116 34-204 150-204 104 0 158 82 138 204-16-14-24-48-28-84-44 14-176 18-224-8-6 40-16 78-36 92z" fill="#1a1a2e"/>
+  <!-- face -->
+  <g fill="none" stroke="#1a1a2e" stroke-width="10" stroke-linecap="round">
+    <path d="M270 286c16-12 40-12 54-2M396 284c16-10 38-10 54 2"/>
+    <rect x="250" y="308" width="92" height="74" rx="26" fill="#fff" fill-opacity=".55"/>
+    <rect x="378" y="308" width="92" height="74" rx="26" fill="#fff" fill-opacity=".55"/>
+    <path d="M342 336c12-8 24-8 36 0M250 336l-22-6M470 336l22-6"/>
+    <path d="M356 388c-6 14 2 20 14 18" stroke="#c98858" stroke-width="8"/>
+  </g>
+  <circle cx="298" cy="346" r="10" fill="#1a1a2e"/><circle cx="422" cy="346" r="10" fill="#1a1a2e"/>
+  <path d="M308 428h104c-8 34-28 48-52 48s-44-14-52-48z" fill="#1a1a2e"/>
+  <path d="M316 428h88l-5 15h-78z" fill="#fff"/>
+  <circle cx="262" cy="410" r="18" fill="#ff6ba8" opacity=".3"/><circle cx="458" cy="410" r="18" fill="#ff6ba8" opacity=".3"/>
+</svg>

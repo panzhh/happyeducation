@@ -43,7 +43,7 @@ export const instructors: Instructor[] = [
     name: 'Dr. Pan',
     role: 'Java Programming & AI Instructor',
     program: 'programming',
-    photo: '/instructors/dr-pan.jpg',
+    photo: '/instructors/dr-pan.svg',
     bio: [
       'Dr. Pan holds a Ph.D. in Computer Science and is a Computer Science and Engineering Researcher with extensive professional experience in software development, AI, and advanced computing technologies.',
       'With a strong combination of academic research and industry experience, Dr. Pan brings real-world engineering expertise to HappyEducation. His teaching focuses on programming, algorithmic thinking, artificial intelligence, and hands-on software development, helping students build strong technical foundations, develop problem-solving skills, and prepare for future academic and technological challenges.',
