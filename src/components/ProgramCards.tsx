@@ -1,12 +1,13 @@
 import { Link } from 'react-router'
 import type { Program } from '../data/programs'
+import { Art } from './Art'
 
 export function ProgramCards({ programs }: { programs: Program[] }) {
   return (
     <div className={programs.length === 3 ? 'cards three' : 'cards'}>
       {programs.map((p) => (
         <Link className="card" key={p.slug} to={`/programs/${p.slug}`} data-subject={p.slug}>
-          <span className="icon" aria-hidden="true">{p.icon}</span>
+          <Art slug={p.slug} />
           <span className="label">{p.grades}</span>
           <h3>{p.name}</h3>
           <p>{p.summary}</p>

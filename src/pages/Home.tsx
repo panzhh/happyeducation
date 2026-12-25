@@ -1,10 +1,9 @@
 import { useState } from 'react'
-import { Link } from 'react-router'
-import { Art } from '../components/Art'
 import { CallToAction } from '../components/CallToAction'
 import { GradeFinder } from '../components/GradeFinder'
 import { ProgramCards } from '../components/ProgramCards'
 import { Sample } from '../components/Sample'
+import { Schedule } from '../components/Schedule'
 import { getProgram, programs, type Slug } from '../data/programs'
 
 const questions = [
@@ -21,34 +20,13 @@ export function Home() {
 
   return (
     <>
-      <title>HappyEducation | Math, reading, programming and research classes</title>
-      <section className="hero wrap">
-        <div>
-          <p className="label">Grades 1–6 and 8–10</p>
-          <h1>Four subjects to help a curious kid <span className="mark">go further.</span></h1>
-          <p className="lede">Programs in math, reading, programming and research that meet students at their level and grow with them.</p>
-          <div className="actions">
-            <Link className="btn" to="/contact">Get started →</Link>
-            <a className="btn-ghost" href="#programs">See programs ↓</a>
-          </div>
-        </div>
-        <div className="window">
-          {programs.map((p) => (
-            <Link key={p.slug} to={`/programs/${p.slug}`} data-subject={p.slug}>
-              <Art slug={p.slug} />
-              <span>{p.name}</span>
-            </Link>
-          ))}
-        </div>
+      <title>HappyEducation | Saturday reading, math, programming and research classes</title>
+      <section className="page-head wrap">
+        <p className="label">Grades 1–6 and 8–10</p>
+        <h1>Saturday classes for <span className="mark">curious kids.</span></h1>
+        <p className="lede">Reading, math, programming and research. Students in grades 3–6 can take both Language Arts and Math Enhancement in one morning.</p>
       </section>
-
-      <div className="strip">
-        <ul className="wrap">
-          <li>Classes every Saturday</li>
-          <li>Placed by level, not just by age</li>
-          <li>Understanding before speed</li>
-        </ul>
-      </div>
+      <Schedule />
 
       <section className="section wrap" id="programs">
         <p className="label">Programs</p>

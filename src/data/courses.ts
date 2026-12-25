@@ -2,7 +2,7 @@ import type { Slug } from './programs'
 
 export type Course = { id: string; name: string; grades: string; program: Slug }
 
-// The weekly schedule, in the order it appears on the Courses page.
+// The weekly schedule, in the order it appears on the home page.
 export const schedule: { day: string; time: string; courses: Course[] }[] = [
   {
     day: 'Saturday',
