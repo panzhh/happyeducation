@@ -12,4 +12,4 @@ npm run build    # type-check and build to dist/
 - `src/data/programs.ts`: program descriptions, grade levels and sample questions
 - `src/styles.css`: colors, type and layout
 
-The site uses client-side routes, so the host must serve `index.html` for unknown paths.
+Pushing to `main` deploys the site to GitHub Pages at myhappyeducation.com. When adding a page, also add its path to the route list in `.github/workflows/deploy.yml`.
