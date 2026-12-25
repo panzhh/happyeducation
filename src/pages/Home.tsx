@@ -11,8 +11,8 @@ const questions = [
   { q: 'Which program should we start with?', a: 'Start with the subject your student needs most, or the one they are most excited about. If you’re not sure, tell us a little about them and we’ll suggest a starting point.' },
   { q: 'Can my student take more than one program?', a: 'Yes. The subjects support each other: reading helps with research, and math helps with programming. Choose as many as you like on the contact form.' },
   { q: 'What if my student is ahead or behind in school?', a: 'Grade levels are a guide. A student can be in one level for math and another for reading.' },
-  { q: 'Does my student need coding experience?', a: 'No. Younger beginners start with blocks, and older beginners can start directly in Python.' },
-  { q: 'When can students join the research program?', a: 'Research begins in grade 6. Before that, reading and math build the skills it depends on.' },
+  { q: 'Does my student need coding experience?', a: 'Advanced Python is for students who already know some Python. If your student is new to coding, tell us and we’ll suggest where to begin.' },
+  { q: 'Which grades is the research class for?', a: 'Applied AI and Research is for grades 9–10.' },
 ]
 
 export function Home() {
@@ -21,10 +21,10 @@ export function Home() {
 
   return (
     <>
-      <title>HappyEducation | K–12 math, reading, programming and research</title>
+      <title>HappyEducation | Math, reading, programming and research classes</title>
       <section className="hero wrap">
         <div>
-          <p className="label">Kindergarten through grade 12</p>
+          <p className="label">Grades 1–6 and 8–10</p>
           <h1>Four subjects to help a curious kid <span className="mark">go further.</span></h1>
           <p className="lede">Programs in math, reading, programming and research that meet students at their level and grow with them.</p>
           <div className="actions">
@@ -44,7 +44,7 @@ export function Home() {
 
       <div className="strip">
         <ul className="wrap">
-          <li>Every grade, K through 12</li>
+          <li>Classes every Saturday</li>
           <li>Placed by level, not just by age</li>
           <li>Understanding before speed</li>
         </ul>

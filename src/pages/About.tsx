@@ -14,7 +14,7 @@ export function About() {
       <section className="page-head wrap">
         <p className="label">About</p>
         <h1>We want students to leave with <span className="mark">better questions.</span></h1>
-        <p className="lede">HappyEducation teaches math, reading, programming and research to students from kindergarten through grade 12. Here is how we think about it.</p>
+        <p className="lede">HappyEducation teaches math, reading, programming and research to students in grades 1–6 and 8–10. Here is how we think about it.</p>
       </section>
       <section className="wrap beliefs">
         {beliefs.map((b) => (

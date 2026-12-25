@@ -2,7 +2,7 @@ export type Slug = 'math' | 'reading' | 'programming' | 'research'
 
 export type Level = {
   grades: string
-  from: number // kindergarten is 0
+  from: number
   to: number
   title: string
   text: string
@@ -28,15 +28,13 @@ export const programs: Program[] = [
     name: 'Math',
     brand: 'Happy Math',
     icon: '➗',
-    grades: 'Grades K–12',
-    summary: 'From counting and place value to calculus, with the reasoning behind every step.',
+    grades: 'Grades 3–6',
+    summary: 'Multiplication, fractions, ratios and problem solving, with the reasoning behind every step.',
     headline: ['Math that makes sense,', 'step by step'],
     intro: 'Students learn why a method works before they practice it, so the next topic has something solid to stand on.',
     levels: [
-      { grades: 'K–2', from: 0, to: 2, title: 'Number sense', text: 'Counting, adding and subtracting with objects, drawings and number lines, then with numerals.', skills: ['Place value', 'Addition and subtraction', 'Shapes'] },
-      { grades: '3–5', from: 3, to: 5, title: 'Multiplication and fractions', text: 'Multiplication and division become fluent, and fractions become numbers that can be compared and combined.', skills: ['Times tables', 'Fractions and decimals', 'Area and volume'] },
-      { grades: '6–8', from: 6, to: 8, title: 'Ratios to algebra', text: 'Ratios, negative numbers and equations lead into the first full year of algebraic thinking.', skills: ['Ratios and percent', 'Linear equations', 'Geometry'] },
-      { grades: '9–12', from: 9, to: 12, title: 'Algebra through calculus', text: 'Support for the high school sequence, with time for proof, modeling and harder problems.', skills: ['Functions', 'Trigonometry', 'Statistics', 'Calculus'] },
+      { grades: '3–4', from: 3, to: 4, title: 'Math Enhancement', text: 'Multiplication and division become fluent, and fractions become numbers that can be compared and combined.', skills: ['Times tables', 'Fractions', 'Area and perimeter'] },
+      { grades: '5–6', from: 5, to: 6, title: 'Math Enhancement', text: 'Fractions and decimals lead into ratios, percent and the first steps toward algebra.', skills: ['Fractions and decimals', 'Ratios and percent', 'Early algebra'] },
     ],
     sample: {
       prompt: 'How many squares of any size can you find in a 3 × 3 grid?',
@@ -49,15 +47,14 @@ export const programs: Program[] = [
     name: 'Reading',
     brand: 'Happy Reading',
     icon: '📚',
-    grades: 'Grades K–12',
-    summary: 'Phonics and fluency first, then close reading, discussion and clear writing.',
+    grades: 'Grades 1–6',
+    summary: 'Phonics and fluency first, then language arts: close reading, discussion and clear writing.',
     headline: ['Readers who notice more', 'on every page'],
     intro: 'Students read real books and articles, talk about what they found, and learn to point to the line that shows it.',
     levels: [
-      { grades: 'K–2', from: 0, to: 2, title: 'Learning to read', text: 'Letter sounds, blending and short books read aloud until the words come easily.', skills: ['Phonics', 'Sight words', 'Retelling'] },
-      { grades: '3–5', from: 3, to: 5, title: 'Reading for meaning', text: 'Chapter books and nonfiction, with a focus on main ideas, new words and what a character is really after.', skills: ['Fluency', 'Vocabulary', 'Main idea'] },
-      { grades: '6–8', from: 6, to: 8, title: 'Reading closely', text: 'Students track themes, weigh evidence and turn a reading into an organized paragraph or essay.', skills: ['Inference', 'Text evidence', 'Essays'] },
-      { grades: '9–12', from: 9, to: 12, title: 'Literature and argument', text: 'Novels, poetry and essays, read for structure and style and answered in the student’s own argument.', skills: ['Literary analysis', 'Rhetoric', 'Long-form writing'] },
+      { grades: '1–2', from: 1, to: 2, title: 'Reading', text: 'Letter sounds, blending and short books read aloud until the words come easily.', skills: ['Phonics', 'Sight words', 'Retelling'] },
+      { grades: '3–4', from: 3, to: 4, title: 'Language Arts', text: 'Chapter books and nonfiction, with a focus on main ideas, new words and well-built paragraphs.', skills: ['Main idea', 'Vocabulary', 'Paragraphs'] },
+      { grades: '5–6', from: 5, to: 6, title: 'Language Arts', text: 'Students read more closely, back up ideas with evidence and turn a reading into an organized essay.', skills: ['Inference', 'Text evidence', 'Essays'] },
     ],
     sample: {
       passage: 'Nora set two cups on the table, looked at the empty chair, and put one back in the cupboard.',
@@ -71,15 +68,13 @@ export const programs: Program[] = [
     name: 'Programming',
     brand: 'Happy Programming',
     icon: '💻',
-    grades: 'Grades K–12',
-    summary: 'Block coding for beginners, then Python, web projects and the ideas behind them.',
+    grades: 'Grades 8–9',
+    summary: 'Java and advanced Python for students ready to write real programs.',
     headline: ['Learn to code by', 'building things'],
-    intro: 'Every level ends in something that runs: a story, a game, a website or a tool someone else can use.',
+    intro: 'Students learn each idea by using it in a program that runs, then finding out how to make it better.',
     levels: [
-      { grades: 'K–2', from: 0, to: 2, title: 'Thinking in steps', text: 'Puzzles, patterns and picture-based blocks that teach sequencing before typing gets in the way.', skills: ['Sequences', 'Patterns', 'Simple loops'] },
-      { grades: '3–5', from: 3, to: 5, title: 'Block coding', text: 'Animations and games in a block-based editor, with loops, conditions and plenty of debugging.', skills: ['Loops', 'Conditions', 'Game design'] },
-      { grades: '6–8', from: 6, to: 8, title: 'First text code', text: 'The move from blocks to Python: variables, functions and small programs that solve a real problem.', skills: ['Python', 'Functions', 'Web basics'] },
-      { grades: '9–12', from: 9, to: 12, title: 'Software and algorithms', text: 'Larger projects, data structures and an introduction to how machine learning works.', skills: ['Data structures', 'Algorithms', 'Apps', 'Intro to AI'] },
+      { grades: '8–9', from: 8, to: 9, title: 'Java Programming', text: 'Variables, loops, methods and classes, practiced by writing programs that solve a real problem.', skills: ['Loops and conditions', 'Methods', 'Classes and objects'] },
+      { grades: '8–9', from: 8, to: 9, title: 'Advanced Python', text: 'For students who already know some Python: larger programs, better structure and careful debugging.', skills: ['Functions and modules', 'Classes', 'Debugging'] },
     ],
     sample: {
       code: 'repeat 4 times:\n    forward 50\n    turn right 90°',
@@ -93,13 +88,12 @@ export const programs: Program[] = [
     name: 'Research',
     brand: 'Happy Research',
     icon: '🔬',
-    grades: 'Grades 6–12',
-    summary: 'Students ask a question of their own, gather evidence and present what they found.',
+    grades: 'Grades 9–10',
+    summary: 'Students apply AI to a question of their own, gather evidence and present what they found.',
     headline: ['Start with a question.', 'Finish with evidence'],
     intro: 'Students take one question from first idea to finished work, learning how to read sources, collect data and explain a result.',
     levels: [
-      { grades: '6–8', from: 6, to: 8, title: 'First investigations', text: 'Choosing a question small enough to answer, running a fair test and sharing the result on a poster.', skills: ['Asking questions', 'Fair tests', 'Charts', 'Posters'] },
-      { grades: '9–12', from: 9, to: 12, title: 'Independent projects', text: 'A longer project with background reading, a method, analysis and a written paper or presentation.', skills: ['Reading papers', 'Study design', 'Data analysis', 'Academic writing'] },
+      { grades: '9–10', from: 9, to: 10, title: 'Applied AI and Research', text: 'Students choose a question, use AI and data to investigate it, and explain the result in a finished project.', skills: ['Asking questions', 'Applied AI', 'Data analysis', 'Presenting'] },
     ],
     sample: {
       prompt: '“Is music good for studying?” is hard to test. How would you rewrite it so that you could?',
@@ -114,4 +108,5 @@ export const navPrograms = navOrder.map((slug) => programs.find((p) => p.slug ==
 
 export const getProgram = (slug?: string) => programs.find((p) => p.slug === slug)
 
-export const gradeName = (g: number) => (g === 0 ? 'Kindergarten' : `Grade ${g}`)
+// Grades offered in the grade picker and contact form.
+export const grades = Array.from({ length: 10 }, (_, i) => i + 1)

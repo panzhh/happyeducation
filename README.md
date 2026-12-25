@@ -1,6 +1,6 @@
 # HappyEducation
 
-Website for K–12 programs in math, reading, programming and research. Built with React, TypeScript and Vite.
+Website for programs in math, reading, programming and research. Built with React, TypeScript and Vite.
 
 ```sh
 npm install

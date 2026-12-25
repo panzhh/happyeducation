@@ -56,7 +56,7 @@ function Footer() {
       <div className="footer-top">
         <div className="footer-about">
           <Link to="/" className="wordmark">{site.name}</Link>
-          <p>Math, reading, programming and research for students from kindergarten through grade 12.</p>
+          <p>Math, reading, programming and research for students in grades 1–6 and 8–10.</p>
           <a href={`mailto:${site.email}`}>{site.email}</a>
         </div>
         <div className="footer-cols">

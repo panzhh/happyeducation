@@ -21,17 +21,17 @@ export function ProgramPage() {
           <p className="lede">{program.intro}</p>
           <div className="actions">
             <Link className="btn" to={contact}>Ask about {program.name} →</Link>
-            <a className="btn-ghost" href="#levels">See levels ↓</a>
+            <a className="btn-ghost" href="#levels">See classes ↓</a>
           </div>
         </div>
         <div className="frame"><Art slug={program.slug} /></div>
       </section>
 
       <section className="section wrap" id="levels">
-        <h2>What students learn, by grade.</h2>
+        <h2>Classes and what students learn.</h2>
         <ol className="levels" data-subject={program.slug}>
           {program.levels.map((l) => (
-            <li key={l.grades}>
+            <li key={l.grades + l.title}>
               <p className="level-grades"><span className="sr-only">Grades </span>{l.grades}</p>
               <div>
                 <h3>{l.title}</h3>

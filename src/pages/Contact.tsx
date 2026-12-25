@@ -1,7 +1,7 @@
 import { useState, type FormEvent } from 'react'
 import { useSearchParams } from 'react-router'
 import { describeCourse } from '../data/courses'
-import { gradeName, programs } from '../data/programs'
+import { grades, programs } from '../data/programs'
 import { site } from '../data/site'
 
 export function Contact() {
@@ -26,7 +26,7 @@ export function Contact() {
   }
 
   const gradeParam = params.get('grade')
-  const defaultGrade = gradeParam && /^([0-9]|1[0-2])$/.test(gradeParam) ? gradeName(Number(gradeParam)) : ''
+  const defaultGrade = grades.some((g) => String(g) === gradeParam) ? `Grade ${gradeParam}` : ''
 
   const course = describeCourse(params.get('course'))
 
@@ -49,7 +49,8 @@ export function Contact() {
             Student’s grade
             <select name="grade" defaultValue={defaultGrade} required>
               <option value="" disabled>Choose a grade</option>
-              {Array.from({ length: 13 }, (_, g) => <option key={g}>{gradeName(g)}</option>)}
+              {grades.map((g) => <option key={g}>{`Grade ${g}`}</option>)}
+              <option>Another grade</option>
             </select>
           </label>
           <fieldset className="subjects">
