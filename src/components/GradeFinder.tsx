@@ -1,16 +1,17 @@
 import { useState } from 'react'
 import { Link } from 'react-router'
-import { grades, programs } from '../data/programs'
+import { courses, coursesFor } from '../data/courses'
+import { grades, navPrograms } from '../data/programs'
 
 export function GradeFinder() {
   const [grade, setGrade] = useState(4)
 
-  const hasClass = programs.some((p) => p.levels.some((l) => grade >= l.from && grade <= l.to))
+  const hasClass = courses.some((c) => grade >= c.grades[0] && grade <= c.grades[1])
 
   return (
     <section className="finder" id="grades">
       <div className="wrap">
-        <p className="label">Find a level</p>
+        <p className="label">Find a class</p>
         <h2>What grade is your student in?</h2>
         <fieldset className="grades">
           <legend className="sr-only">Grade</legend>
@@ -22,19 +23,14 @@ export function GradeFinder() {
           ))}
         </fieldset>
         <ul className="finder-list" aria-live="polite">
-          {programs.map((p) => {
-            const levels = p.levels.filter((l) => grade >= l.from && grade <= l.to)
+          {navPrograms.map((p) => {
+            const classes = coursesFor(p.slug).filter((c) => grade >= c.grades[0] && grade <= c.grades[1])
             return (
               <li key={p.slug}>
                 <h3><span aria-hidden="true">{p.icon}</span> <Link to={`/programs/${p.slug}`}>{p.name}</Link></h3>
                 <div>
-                  {levels.map((l) => (
-                    <div key={l.title}>
-                      <p className="finder-title">{l.title}</p>
-                      <p>{l.text}</p>
-                    </div>
-                  ))}
-                  {levels.length === 0 && <p>Classes are for {p.grades.toLowerCase()}.</p>}
+                  {classes.map((c) => <p className="finder-title" key={c.id}>{c.name}</p>)}
+                  {classes.length === 0 && <p>Classes are for {p.grades.toLowerCase()}.</p>}
                 </div>
               </li>
             )

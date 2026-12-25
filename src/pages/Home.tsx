@@ -10,8 +10,8 @@ const questions = [
   { q: 'Which program should we start with?', a: 'Start with the subject your student needs most, or the one they are most excited about. If you’re not sure, tell us a little about them and we’ll suggest a starting point.' },
   { q: 'Can my student take more than one program?', a: 'Yes. The subjects support each other: reading helps with research, and math helps with programming. Choose as many as you like on the contact form.' },
   { q: 'What if my student is ahead or behind in school?', a: 'Grade levels are a guide. A student can be in one level for math and another for reading.' },
-  { q: 'Does my student need coding experience?', a: 'Advanced Python is for students who already know some Python. If your student is new to coding, tell us and we’ll suggest where to begin.' },
-  { q: 'Which grades is the research class for?', a: 'Applied AI and Research is for grades 9–10.' },
+  { q: 'Does my student need coding experience?', a: 'Not for Python Beginner, Introduction to Python or Introduction to Java. The advanced classes and Applied AI and Research expect some coding experience, which is listed with each class.' },
+  { q: 'Which grades are the research classes for?', a: 'The science fair projects are for grades 9–11, and Applied AI and Research is for grades 10–11.' },
 ]
 
 export function Home() {
@@ -20,11 +20,11 @@ export function Home() {
 
   return (
     <>
-      <title>HappyEducation | Saturday reading, math, programming and research classes</title>
+      <title>HappyEducation | Weekend reading, math, programming and research classes</title>
       <section className="page-head wrap">
-        <p className="label">Grades 1–6 and 8–10</p>
-        <h1>Saturday classes for <span className="mark">curious kids.</span></h1>
-        <p className="lede">Reading, math, programming and research. Students in grades 3–6 can take both Language Arts and Math Enhancement in one morning.</p>
+        <p className="label">Spring 2027 · Grades 1–11</p>
+        <h1>Weekend classes for <span className="mark">curious kids.</span></h1>
+        <p className="lede">Reading, math, programming and research, starting January 23, 2027. Students in grades 1–6 can take both language arts and math in one morning.</p>
       </section>
       <Schedule />
 

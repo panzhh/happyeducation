@@ -56,7 +56,7 @@ function Footer() {
       <div className="footer-top">
         <div className="footer-about">
           <Link to="/" className="wordmark">{site.name}</Link>
-          <p>Math, reading, programming and research for students in grades 1–6 and 8–10.</p>
+          <p>Math, reading, programming and research for students in grades 1–11.</p>
           <a href={`mailto:${site.email}`}>{site.email}</a>
         </div>
         <div className="footer-cols">
@@ -68,7 +68,7 @@ function Footer() {
             <h2>Families</h2>
             <Link to="/#courses">Courses</Link>
             <Link to="/gallery">Gallery</Link>
-            <Link to="/#grades">Find a level</Link>
+            <Link to="/#grades">Find a class</Link>
             <Link to="/#questions">Questions</Link>
             <Link to="/about">About</Link>
             <Link to="/contact">Contact</Link>

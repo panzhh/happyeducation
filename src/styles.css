@@ -57,7 +57,6 @@ p.label { margin-bottom: 18px; }
 .btn:active, .nav-links .nav-cta:active { transform: translateY(2px); box-shadow: 0 2px var(--coral-shade); }
 .btn-ghost { background: var(--card); box-shadow: inset 0 0 0 2.5px var(--border); }
 .btn-ghost:hover { transform: translateY(-2px); box-shadow: inset 0 0 0 2.5px var(--border), 0 5px var(--border); }
-.actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 34px; }
 
 /* Navigation */
 .nav { position: fixed; inset: 0 0 auto; z-index: 100; height: 80px; padding-inline: max(var(--gutter), calc((100% - 1200px) / 2)); display: flex; align-items: center; justify-content: space-between; gap: 24px; background: #fffbf5f7; border-bottom: 2.5px solid var(--border); }
@@ -69,10 +68,6 @@ p.label { margin-bottom: 18px; }
 .nav-links .nav-cta { padding: 11px 24px; }
 .menu-btn { display: none; min-height: 44px; padding: 10px 0; background: none; border: 0; font-weight: 800; color: var(--coral-deep); cursor: pointer; }
 
-/* Hero */
-.hero { padding-top: 136px; padding-bottom: 80px; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: 64px; align-items: center; }
-.hero h1 { margin: 6px 0 22px; }
-.frame { overflow: hidden; border: 3px solid var(--border); width: 100%; max-width: 460px; justify-self: end; aspect-ratio: 9 / 10; border-radius: var(--radius-lg); box-shadow: 8px 8px 0 var(--border); }
 .art { display: block; width: 100%; height: 100%; }
 
 
@@ -81,7 +76,6 @@ p.label { margin-bottom: 18px; }
 .cards.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .card { display: flex; flex-direction: column; padding: 26px; background: var(--card); border: 2.5px solid var(--border); border-radius: var(--radius-lg); text-decoration: none; transition: transform .2s, box-shadow .2s; }
 .card:hover { transform: translateY(-5px) rotate(-.5deg); box-shadow: 6px 6px 0 var(--border); }
-.icon { font-size: 2.3rem; line-height: 1.2; margin-bottom: 16px; }
 .card .art { height: auto; aspect-ratio: 1; margin-bottom: 20px; border-radius: 16px; }
 .card h3 { font-size: 1.4rem; margin: 14px 0 8px; }
 .card p { flex: 1; font-size: .95rem; color: var(--muted); }
@@ -91,7 +85,7 @@ p.label { margin-bottom: 18px; }
 
 /* Grade finder */
 .finder { background: var(--surface); border-block: 2.5px solid var(--border); padding-block: var(--section); }
-.grades { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 10px; margin: 32px 0; }
+.grades { display: grid; grid-template-columns: repeat(11, minmax(0, 1fr)); gap: 10px; margin: 32px 0; }
 .grades label, .subjects label { position: relative; cursor: pointer; }
 .grades input, .subjects input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
 .grades span { display: grid; place-items: center; height: 60px; border: 2.5px solid var(--border); border-radius: 18px; background: var(--card); font-family: var(--font-display); font-size: 1.3rem; transition: transform .15s, border-color .15s; }
@@ -107,7 +101,6 @@ p.label { margin-bottom: 18px; }
 .finder-list a:hover { color: var(--coral-deep); }
 .finder-list p { max-width: 640px; color: var(--muted); }
 .finder-list .finder-title { color: var(--ink); font-weight: 800; }
-.finder-list div > div + div { margin-top: 14px; }
 .finder-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 28px; margin-top: 34px; }
 .finder-foot p { max-width: 480px; font-size: .95rem; color: var(--muted); }
 
@@ -147,28 +140,48 @@ details p { color: var(--muted); }
 .cta p { max-width: 520px; margin: 14px auto 28px; font-size: 1.1rem; color: var(--muted); }
 
 /* Program page */
-.levels { display: grid; gap: 18px; margin-top: 40px; }
-.levels > li { display: grid; grid-template-columns: 110px minmax(0, 1.3fr) minmax(0, 1fr); gap: 14px 36px; align-items: center; padding: 28px 32px; background: var(--card); border: 2.5px solid var(--border); border-radius: var(--radius-lg); }
-.level-grades { font-family: var(--font-display); font-size: 1.9rem; line-height: 1.1; color: var(--subject-deep); }
-.levels h3 { font-size: 1.35rem; margin-bottom: 8px; }
-.levels div p { max-width: 520px; color: var(--muted); }
-.tags { display: flex; flex-wrap: wrap; gap: 8px; }
-.tags li { padding: 4px 13px; border-radius: 50px; background: var(--subject-tint); color: var(--subject-deep); font-size: .87rem; font-weight: 800; }
-.schedule + .section { padding-top: 0; }
-#levels + .try, .try + .section:not(.faq) { padding-top: 0; }
+.try + .section:not(.faq) { padding-top: 0; }
 
-/* Course schedule */
-.schedule { display: grid; gap: 28px; padding-bottom: var(--section); }
-.schedule section { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 16px 36px; padding-top: 28px; border-top: 2px dashed var(--border); }
-.schedule h2 { font-size: 1.45rem; line-height: 1.35; }
-.schedule h2 span { display: block; font: 800 .95rem/1.6 var(--font-sans); color: var(--muted); }
-.schedule ul { display: grid; gap: 14px; }
-.schedule li { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 12px 20px; padding: 20px 26px; background: var(--card); border: 2.5px solid var(--border); border-radius: var(--radius-lg); }
-.schedule .icon { margin: 0; }
-.schedule h3 { font-size: 1.3rem; margin-bottom: 8px; }
-.schedule .label { margin: 0; }
-.schedule .more { padding: 9px 18px; text-decoration: none; }
-.schedule .more:hover { background: var(--subject-deep); color: #fff; }
+/* Courses */
+.jump { display: flex; flex-wrap: wrap; gap: 10px; }
+.jump a { padding: 8px 18px; border-radius: 50px; background: var(--subject-tint); color: var(--subject-deep); font-weight: 800; text-decoration: none; }
+.jump a:hover { background: var(--subject-deep); color: #fff; }
+/* .courses copies the card styles of happyprogramming.net exactly */
+.schedule, .class-band { padding-block: 56px var(--section); background: var(--surface); border-block: 2.5px solid var(--border); }
+.class-band { padding-top: 128px; border-top: 0; }
+.class-band h1 { margin-bottom: 32px; }
+.schedule h2 { margin-bottom: 24px; }
+.schedule section { padding-top: 48px; }
+.courses { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; align-items: start; line-height: 1.6; }
+.courses li { padding: 28px; background: var(--card); border: 2.5px solid var(--border); border-radius: var(--radius-lg); overflow: hidden; transition: all .2s; }
+.courses li:hover { transform: translateY(-5px) rotate(-.5deg); box-shadow: 6px 6px 0 var(--border); }
+.course-icon { font-size: 2.2rem; margin-bottom: 14px; }
+.course-badge { display: inline-block; margin-bottom: 12px; padding: 4px 12px; border: 2px solid; border-radius: 50px; font-size: .7rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
+.course-badge.beginner { border-color: #2dcb8580; color: #2dcb85; background: #2dcb851a; }
+.course-badge.intermediate { border-color: #4a8fe280; color: #4a8fe2; background: #4a8fe21a; }
+.course-badge.advanced { border-color: #9b6bff80; color: #9b6bff; background: #9b6bff1a; }
+.courses h3 { font-size: 1.1rem; line-height: 1.6; margin-bottom: 8px; }
+.courses p { margin-bottom: 16px; font-size: .85rem; font-weight: 600; line-height: 1.65; color: #776c5b; }
+.courses .course-meta { margin-bottom: 6px; font-size: .78rem; font-weight: 700; line-height: 1.6; }
+.course-foot { display: flex; align-items: center; justify-content: space-between; padding-top: 14px; border-top: 2px dashed var(--border); }
+.course-foot span { font-size: 1.1rem; font-weight: 800; color: var(--coral); }
+.course-foot a { padding: 5px 12px; border: 2px solid #ff6b4a33; border-radius: 50px; background: #ff6b4a14; font-size: .9rem; font-weight: 800; color: var(--coral); text-decoration: none; transition: all .15s; }
+.course-foot a:hover { background: var(--coral); color: #fff; }
+
+.courses .poster-card { display: flex; flex-direction: column; gap: 14px; }
+.poster-card h3, .courses .poster-card .course-meta { margin-bottom: 0; }
+.poster-card .course-foot { margin-top: auto; }
+.poster-card .course-foot span { font-size: .9rem; line-height: 1.35; }
+.poster-open { position: relative; display: block; width: 100%; padding: 0; overflow: hidden; line-height: 0; background: none; border: 2.5px solid var(--border); border-radius: 28px; cursor: zoom-in; }
+.poster-open img { display: block; width: 100%; height: auto; transition: transform .25s ease; }
+.poster-open:hover img { transform: scale(1.03); }
+.poster-open span { position: absolute; left: 50%; bottom: 12px; transform: translate(-50%); padding: 5px 12px; border-radius: 50px; background: #1a1a2ed1; color: #fff; font-size: .72rem; font-weight: 800; line-height: 1.2; letter-spacing: .04em; text-transform: uppercase; opacity: 0; transition: opacity .2s ease; }
+.poster-open:hover span, .poster-open:focus-visible span { opacity: 1; }
+.poster-view { margin: auto; padding: 0; border: 0; background: none; max-width: min(560px, calc(100vw - 32px)); max-height: 92dvh; overflow: visible; }
+.poster-view::backdrop { background: #1a1a2ee0; backdrop-filter: blur(4px); }
+.poster-view img { display: block; width: auto; height: auto; max-width: 100%; max-height: 92dvh; border-radius: 12px; box-shadow: 0 20px 60px #00000080; }
+.poster-view button { position: absolute; top: -18px; right: -18px; width: 56px; height: 56px; padding: 0; border: 3px solid #fff; border-radius: 50%; background: var(--coral); color: #fff; font-size: 1.5rem; font-weight: 800; line-height: 1; box-shadow: 0 4px 16px #00000073; cursor: pointer; transition: transform .15s, background .15s; }
+.poster-view button:hover { transform: scale(1.1); background: #e85535; }
 
 /* Gallery */
 .gallery { padding-bottom: var(--section); text-align: center; }
@@ -187,7 +200,7 @@ details p { color: var(--muted); }
 .viewer-bar button { min-width: 48px; height: 48px; padding: 0 18px; border: 0; border-radius: 50px; background: #fff; color: var(--ink); font-weight: 800; cursor: pointer; }
 .viewer-bar button:hover { background: var(--tint); color: var(--coral-deep); }
 .viewer-bar :focus-visible { outline-color: var(--coral); }
-body:has(.viewer[open]) { overflow: hidden; }
+body:has(dialog[open]) { overflow: hidden; }
 
 /* About, contact, not found */
 .page-head { padding-top: 148px; padding-bottom: 56px; }
@@ -238,34 +251,27 @@ form .subjects span { border-color: var(--control); }
 
 @media (max-width: 1100px) {
   .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .levels > li { grid-template-columns: 90px minmax(0, 1fr); align-items: start; }
-  .levels .tags { grid-column: 2; }
   .gallery ul { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
 @media (max-width: 860px) {
   :root { --gutter: 20px; --section: 72px; }
-  .hero { padding-top: 116px; padding-bottom: 56px; }
-  .hero, .try, .contact { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+  .try, .contact { grid-template-columns: minmax(0, 1fr); gap: 40px; }
   .lede { font-size: 1.08rem; }
-    .frame { justify-self: start; }
-  .grades { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
+  .grades { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; }
   .grades span { height: 50px; font-size: 1.1rem; border-radius: 14px; }
   .page-head, .contact { padding-top: 120px; }
-  .schedule section { grid-template-columns: minmax(0, 1fr); }
 }
 
 @media (max-width: 600px) {
-  .cards, .cards.three, .beliefs { grid-template-columns: minmax(0, 1fr); }
+  .courses li { padding: 22px; }
+  .poster-view button { top: 8px; right: 8px; width: 48px; height: 48px; font-size: 1.3rem; }
+  .course-foot { flex-direction: column; align-items: flex-start; gap: 10px; }
+  .cards, .cards.three, .beliefs, .courses { grid-template-columns: minmax(0, 1fr); }
   .finder-list { padding: 4px 22px; }
-  .finder-list li, .levels > li { grid-template-columns: minmax(0, 1fr); }
-  .levels > li { padding: 24px 22px; }
-  .levels .tags { grid-column: 1; }
-  .schedule li { grid-template-columns: auto minmax(0, 1fr); padding: 20px; }
-  .schedule .more { grid-column: 1 / -1; text-align: center; }
+  .finder-list li { grid-template-columns: minmax(0, 1fr); }
   .gallery ul { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
   .sample, form { padding: 24px 20px; }
-  .frame { max-width: calc(100% - 8px); }
 }
 
 @media (prefers-reduced-motion: reduce) {
