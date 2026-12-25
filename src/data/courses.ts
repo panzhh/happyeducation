@@ -18,8 +18,8 @@ export type Course = {
   accent: [string, string]
 }
 
-// Every class on the site. All but Python Beginner are copied word for word
-// from happyprogramming.net. The home page, program pages, grade picker and
+// Every class on the site. Descriptions come from happyprogramming.net; some
+// times, names and session counts have since been changed for this site. The home page, program pages, grade picker and
 // contact form all read this list.
 export const courses: Course[] = [
   {
@@ -30,7 +30,7 @@ export const courses: Course[] = [
     program: "reading",
     level: "Beginner",
     grades: [1, 2],
-    time: "Saturday · 9:30AM–11:00AM · 90 minutes · Jan 23 – Jun 6, 2027",
+    time: "Saturday · 12:30PM–1:25PM · 55 minutes · Jan 23 – Jun 6, 2027",
     price: "$999",
     text: "Help young readers and writers grow with confidence. Students build phonics, sight-word, and fluency skills, expand their vocabulary, and learn to understand and retell stories through read-alouds and shared reading. They practice writing complete sentences and short stories, with a focus on spelling, capitalization, and punctuation, while discovering a love of books.",
   },
@@ -42,7 +42,7 @@ export const courses: Course[] = [
     program: "reading",
     level: "Beginner",
     grades: [3, 4],
-    time: "Saturday · 11:10AM–12:40PM · 90 minutes · Jan 23 – Jun 6, 2027",
+    time: "Saturday · 9:30AM–10:55AM · 85 minutes · Jan 23 – Jun 6, 2027",
     price: "$1099",
     text: "Strengthen the reading and writing skills students need as schoolwork grows more demanding. Students read chapter books and nonfiction, practicing comprehension strategies like finding the main idea, making inferences, and comparing texts. They write well-organized paragraphs, stories, and short reports, building vocabulary, grammar, and the habit of planning and revising their work.",
   },
@@ -54,7 +54,7 @@ export const courses: Course[] = [
     program: "reading",
     level: "Beginner",
     grades: [5, 6],
-    time: "Saturday · 9:30AM–11:00AM · 90 minutes · Jan 23 – Jun 6, 2027",
+    time: "Saturday · 11:00AM–12:25PM · 85 minutes · Jan 23 – Jun 6, 2027",
     price: "$1249",
     text: "Build strong reading and writing skills that set students up for success in middle school and beyond. Students read and discuss engaging fiction and nonfiction, sharpening comprehension, vocabulary, and critical thinking. They practice narrative, informative, and persuasive writing, learning to organize ideas, support claims with evidence, and revise their work, while strengthening grammar, punctuation, and clear expression along the way.",
   },
@@ -66,7 +66,7 @@ export const courses: Course[] = [
     program: "math",
     level: "Beginner",
     grades: [1, 2],
-    time: "Saturday · 11:10AM–12:40PM · 90 minutes · Jan 23 – Jun 6, 2027",
+    time: "Saturday · 11:00AM–12:25PM · 85 minutes · Jan 23 – Jun 6, 2027",
     price: "$999",
     text: "Build a strong, joyful foundation in math. Students develop number sense, counting and place value, and master addition and subtraction facts, then explore early multiplication, shapes, measurement, time, and money. Hands-on activities, games, and simple word problems help young learners think flexibly, explain their reasoning, and grow confident with numbers.",
   },
@@ -78,7 +78,7 @@ export const courses: Course[] = [
     program: "math",
     level: "Beginner",
     grades: [3, 4],
-    time: "Saturday · 9:30AM–11:00AM · 90 minutes · Jan 23 – Jun 6, 2027",
+    time: "Saturday · 11:00AM–12:25PM · 85 minutes · Jan 23 – Jun 6, 2027",
     price: "$1099",
     text: "Strengthen essential math skills and build problem-solving confidence. Students master multiplication and division, work with multi-digit numbers, and develop a solid understanding of fractions, while exploring geometry, measurement, and data. Engaging multi-step word problems and logic puzzles teach students to reason carefully and explain their thinking, preparing them for more advanced math.",
   },
@@ -90,7 +90,7 @@ export const courses: Course[] = [
     program: "math",
     level: "Beginner",
     grades: [5, 6],
-    time: "Saturday · 11:10AM–12:40PM · 90 minutes · Jan 23 – Jun 6, 2027",
+    time: "Saturday · 9:30AM–10:55AM · 85 minutes · Jan 23 – Jun 6, 2027",
     price: "$1249",
     text: "Strengthen core math skills and build the confidence to tackle more challenging problems. Students deepen their understanding of fractions, decimals, ratios, and percentages, explore early algebra and geometry, and sharpen mental math and number sense. Through engaging word problems and logic puzzles, they learn to reason step by step and explain their thinking, building a solid foundation for middle school math and math competitions.",
   },
