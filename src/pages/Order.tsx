@@ -130,7 +130,7 @@ function Checkout({ items }: { items: Item[] }) {
             <ul className="order-lines">
               {items.map((i) => <OrderLine key={i.course.id} item={i} grade={grade} />)}
             </ul>
-            <Link to="/schedule" className="order-more">+ Add another class</Link>
+            <Link to="/schedule" className="order-more">+ Enroll in another class</Link>
           </fieldset>
 
           <fieldset>
