@@ -10,7 +10,7 @@ const grades = ['1st', '2nd', '3rd', '4th', '5th', '6th', '7th', '8th', '9th', '
 const blank = {
   studentFirstName: '', studentLastName: '', studentGrade: '',
   parentName: '', parentEmail: '', parentPhone: '',
-  payment: '',
+  payment: 'Zelle',
 }
 type Values = typeof blank
 type Errors = Partial<Values>
