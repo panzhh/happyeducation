@@ -35,7 +35,7 @@ export function Order() {
     <div className="enroll enroll-missing">
       <title>Your enrollment | HappyEducation</title>
       <h1>Your enrollment is empty.</h1>
-      <Link to="/schedule" className="btn">See the class schedule</Link>
+      <Link to="/schedule" className="btn">See all classes</Link>
     </div>
   )
 }

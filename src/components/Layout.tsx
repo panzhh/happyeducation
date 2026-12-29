@@ -70,7 +70,6 @@ function Footer() {
           </div>
           <div>
             <h2>Families</h2>
-            <Link to="/#courses">Courses</Link>
             <Link to="/schedule">Classes</Link>
             <Link to="/gallery">Gallery</Link>
             <Link to="/#grades">Find a class</Link>
