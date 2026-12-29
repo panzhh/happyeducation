@@ -40,7 +40,7 @@ function Nav() {
         {navPrograms.map((p) => (
           <NavLink key={p.slug} to={`/programs/${p.slug}`} data-subject={p.slug}>{p.brand}</NavLink>
         ))}
-        <NavLink to="/schedule">Schedule</NavLink>
+        <NavLink to="/schedule">Classes</NavLink>
         <NavLink to="/gallery">Gallery</NavLink>
       </nav>
       <NavLink to="/enrollment" className="nav-order" aria-label={`Your enrollment, ${count} ${count === 1 ? 'class' : 'classes'}`}>
