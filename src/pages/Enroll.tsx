@@ -78,7 +78,7 @@ function EnrollForm({ course: c }: { course: Course }) {
           </div>
         </fieldset>
 
-        <button className="enroll-confirm">{saved ? 'Update my enrollment' : 'Add to my enrollment'} · {priceOf(c, format)}</button>
+        <button className="enroll-confirm">{saved ? 'Update my enrollment' : 'Enroll'} · {priceOf(c, format)}</button>
       </form>
     </div>
   )
