@@ -31,7 +31,7 @@ export function SchedulePage() {
       <title>Class schedule | HappyEducation</title>
       <div className="wrap">
         <h1>Class schedule</h1>
-        <p className="lede">Spring 2027. Add the classes you want, then enroll once for all of them.</p>
+        <p className="lede">Spring 2027. Choose the classes you want, then submit one enrollment for all of them.</p>
         <div className="week-filters">
           <label>Grade
             <select value={grade} onChange={(e) => setGrade(e.target.value)}>
@@ -95,14 +95,14 @@ function Row({ course: c }: { course: Course }) {
         <button
           type="button"
           aria-pressed={!!line}
-          aria-label={`Add ${c.name} to enrollment`}
+          aria-label={`${line ? 'Selected:' : 'Enroll in'} ${c.name}`}
           onClick={() => {
             if (!line) return putLine({ id: c.id, slot, format: 'In-person' })
             setPicked(line.slot)
             removeLine(c.id)
           }}
         >
-          {line ? '✓ Added' : '+ Add'}
+          {line ? '✓ Selected' : 'Enroll'}
         </button>
       </div>
     </li>
