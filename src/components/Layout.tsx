@@ -2,11 +2,13 @@ import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router'
 import { navPrograms } from '../data/programs'
 import { site } from '../data/site'
+import { useOrder } from '../order'
 
 function Nav() {
   const [menuOpen, setMenuOpen] = useState(false)
   const nav = useRef<HTMLElement>(null)
   const location = useLocation()
+  const count = useOrder().length
 
   const close = () => setMenuOpen(false)
 
@@ -38,8 +40,12 @@ function Nav() {
         {navPrograms.map((p) => (
           <NavLink key={p.slug} to={`/programs/${p.slug}`} data-subject={p.slug}>{p.brand}</NavLink>
         ))}
+        <NavLink to="/schedule">Schedule</NavLink>
         <NavLink to="/gallery">Gallery</NavLink>
       </nav>
+      <NavLink to="/enrollment" className="nav-order" aria-label={`Your enrollment, ${count} ${count === 1 ? 'class' : 'classes'}`}>
+        <span aria-hidden="true">🛒</span> <span className="nav-order-text">Enrollment</span>{count > 0 && <b>{count}</b>}
+      </NavLink>
       <button className="menu-btn" aria-expanded={menuOpen} aria-controls="site-menu" onClick={() => setMenuOpen(!menuOpen)}>
         {menuOpen ? 'Close' : 'Menu'}
       </button>
@@ -65,6 +71,7 @@ function Footer() {
           <div>
             <h2>Families</h2>
             <Link to="/#courses">Courses</Link>
+            <Link to="/schedule">Schedule</Link>
             <Link to="/gallery">Gallery</Link>
             <Link to="/#grades">Find a class</Link>
             <Link to="/#questions">Questions</Link>

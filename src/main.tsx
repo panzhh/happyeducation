@@ -10,7 +10,9 @@ import { Enroll } from './pages/Enroll'
 import { Gallery } from './pages/Gallery'
 import { Home } from './pages/Home'
 import { NotFound } from './pages/NotFound'
+import { Order } from './pages/Order'
 import { ProgramPage } from './pages/ProgramPage'
+import { SchedulePage } from './pages/SchedulePage'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
@@ -23,6 +25,8 @@ createRoot(document.getElementById('root')!).render(
           <Route path="gallery" element={<Gallery />} />
           <Route path="about" element={<Navigate to="/" replace />} />
           <Route path="enroll/:id" element={<Enroll />} />
+          <Route path="schedule" element={<SchedulePage />} />
+          <Route path="enrollment" element={<Order />} />
           <Route path="contact" element={<Contact />} />
           <Route path="*" element={<NotFound />} />
         </Route>

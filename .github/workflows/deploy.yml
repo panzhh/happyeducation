@@ -34,7 +34,7 @@ jobs:
         working-directory: dist
         run: |
           mkdir -p programs enroll
-          for page in 404 about contact courses gallery programs/reading programs/math programs/programming programs/research; do
+          for page in 404 about contact courses gallery schedule enrollment programs/reading programs/math programs/programming programs/research; do
             cp index.html "$page.html"
           done
           for id in $(sed -n 's/^    id: "\(.*\)",$/\1/p' ../src/data/courses.ts); do
