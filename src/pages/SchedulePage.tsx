@@ -28,9 +28,9 @@ export function SchedulePage() {
 
   return (
     <div className="week">
-      <title>Class schedule | HappyEducation</title>
+      <title>Classes | HappyEducation</title>
       <div className="wrap">
-        <h1>Class schedule</h1>
+        <h1>Classes</h1>
         <p className="lede">Spring 2027. Choose the classes you want, then submit one enrollment for all of them.</p>
         <div className="week-filters">
           <label>Grade
