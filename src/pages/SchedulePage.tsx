@@ -23,7 +23,7 @@ export function SchedulePage() {
   const fits = (c: Course) => (!grade || (c.grades[0] <= Number(grade) && Number(grade) <= c.grades[1])) && (!subject || c.program === subject)
   const groups = [
     ...times,
-    { slot: 'flexible', label: 'Afternoons · choose your time', courses: flexible },
+    { slot: 'flexible', label: 'Sunday · choose your time', courses: flexible },
   ].map((g) => ({ ...g, courses: g.courses.filter(fits) })).filter((g) => g.courses.length)
 
   return (

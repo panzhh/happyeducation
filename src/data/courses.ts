@@ -165,7 +165,7 @@ export const courses: Course[] = [
     program: "research",
     level: "Advanced",
     grades: [9, 11],
-    time: "Saturday / Sunday · Jan 23 – May 9, 2027 · 14 sessions (28 hrs)",
+    time: "Sunday · Jan 24 – May 9, 2027 · 14 sessions (28 hrs)",
     price: "$3999",
     onlinePrice: "$2499",
     note: "Science Fair / Research Project",
@@ -180,7 +180,7 @@ export const courses: Course[] = [
     program: "research",
     level: "Advanced",
     grades: [9, 11],
-    time: "Saturday / Sunday · Jan 23 – May 9, 2027 · 14 sessions (28 hrs)",
+    time: "Sunday · Jan 24 – May 9, 2027 · 14 sessions (28 hrs)",
     price: "$3999",
     onlinePrice: "$2499",
     note: "Science Fair / Research Project",
@@ -195,7 +195,7 @@ export const courses: Course[] = [
     program: "research",
     level: "Advanced",
     grades: [9, 11],
-    time: "Saturday / Sunday · Jan 23 – May 9, 2027 · 14 sessions (28 hrs)",
+    time: "Sunday · Jan 24 – May 9, 2027 · 14 sessions (28 hrs)",
     price: "$3999",
     onlinePrice: "$2499",
     note: "Science Fair / Research Project",
@@ -210,7 +210,7 @@ export const courses: Course[] = [
     program: "research",
     level: "Advanced",
     grades: [9, 11],
-    time: "Saturday / Sunday · Jan 23 – May 9, 2027 · 14 sessions (28 hrs)",
+    time: "Sunday · Jan 24 – May 9, 2027 · 14 sessions (28 hrs)",
     price: "$3999",
     onlinePrice: "$2499",
     note: "Science Fair / Research Project",
@@ -225,7 +225,7 @@ export const courses: Course[] = [
     program: "research",
     level: "Advanced",
     grades: [9, 11],
-    time: "Saturday / Sunday · Jan 23 – May 9, 2027 · 14 sessions (28 hrs)",
+    time: "Sunday · Jan 24 – May 9, 2027 · 14 sessions (28 hrs)",
     price: "$3999",
     onlinePrice: "$2499",
     note: "Science Fair / Research Project",
@@ -240,7 +240,7 @@ export const courses: Course[] = [
     program: "research",
     level: "Advanced",
     grades: [9, 11],
-    time: "Saturday / Sunday · Jan 23 – May 9, 2027 · 14 sessions (28 hrs)",
+    time: "Sunday · Jan 24 – May 9, 2027 · 14 sessions (28 hrs)",
     price: "$3999",
     onlinePrice: "$2499",
     note: "Science Fair / Research Project",
@@ -255,7 +255,7 @@ export const courses: Course[] = [
     program: "research",
     level: "Advanced",
     grades: [9, 11],
-    time: "Saturday / Sunday · Jan 23 – May 9, 2027 · 14 sessions (28 hrs)",
+    time: "Sunday · Jan 24 – May 9, 2027 · 14 sessions (28 hrs)",
     price: "$3999",
     onlinePrice: "$2499",
     note: "Science Fair / Research Project",
@@ -270,7 +270,7 @@ export const courses: Course[] = [
     program: "research",
     level: "Advanced",
     grades: [9, 11],
-    time: "Saturday / Sunday · Jan 23 – May 9, 2027 · 14 sessions (28 hrs)",
+    time: "Sunday · Jan 24 – May 9, 2027 · 14 sessions (28 hrs)",
     price: "$3999",
     onlinePrice: "$2499",
     note: "Science Fair / Research Project",
@@ -285,7 +285,7 @@ export const courses: Course[] = [
     program: "research",
     level: "Advanced",
     grades: [9, 11],
-    time: "Saturday / Sunday · Jan 23 – May 9, 2027 · 14 sessions (28 hrs)",
+    time: "Sunday · Jan 24 – May 9, 2027 · 14 sessions (28 hrs)",
     price: "$3999",
     onlinePrice: "$2499",
     note: "Science Fair / Research Project",
@@ -300,7 +300,7 @@ export const courses: Course[] = [
     program: "research",
     level: "Advanced",
     grades: [9, 11],
-    time: "Saturday / Sunday · Jan 23 – May 9, 2027 · 14 sessions (28 hrs)",
+    time: "Sunday · Jan 24 – May 9, 2027 · 14 sessions (28 hrs)",
     price: "$3999",
     onlinePrice: "$2499",
     note: "Science Fair / Research Project",
@@ -310,7 +310,7 @@ export const courses: Course[] = [
 
 export const coursesFor = (program: Slug) => courses.filter((c) => c.program === program)
 
-// The times a family can choose when enrolling: four weekend times for research
+// The times a family can choose when enrolling: two Sunday times for research
 // classes, and only the listed time for every other class.
 export function slotsFor(c: Course) {
   const [day, hours] = c.time.split(' · ')
@@ -318,6 +318,6 @@ export function slotsFor(c: Course) {
   const fixed = c.program !== 'research'
   const times = fixed
     ? [[day, hours.replace('–', ' – ')]]
-    : ['Saturday', 'Sunday'].flatMap((d) => [[d, '2:00PM – 4:00PM'], [d, '4:00PM – 6:00PM']])
+    : [['Sunday', '2:00PM – 4:00PM'], ['Sunday', '4:00PM – 6:00PM']]
   return times.map(([label, time]) => ({ id: `${label} ${time}`, label, time, dates }))
 }
