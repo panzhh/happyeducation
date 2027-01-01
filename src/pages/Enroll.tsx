@@ -54,6 +54,7 @@ function EnrollForm({ course: c }: { course: Course }) {
           </div>
           <h1>{c.name}</h1>
           <p>{c.text}</p>
+          {slots.length === 1 && <p className="enroll-time">{slots[0].label} · {slots[0].time}<br />{slots[0].dates}</p>}
           {c.note && <p className="enroll-note">⚠️ {c.note}</p>}
           <p className="enroll-price">{c.onlinePrice ? `In-person ${c.price} · Online ${c.onlinePrice}` : c.price}</p>
         </div>
@@ -68,15 +69,17 @@ function EnrollForm({ course: c }: { course: Course }) {
           </fieldset>
         )}
 
-        <fieldset>
-          <legend>{slots.length > 1 ? 'Choose a time slot' : 'Class time'}</legend>
-          <div className="choices">
-            {slots.map((s) => (
-              <Choice key={s.id} name="slot" value={s.id} checked={slot === s.id} onChange={() => { setSlot(s.id); setError(false) }} label={s.label} details={[s.time, s.dates]} />
-            ))}
-            {error && <p className="enroll-error" role="alert">Please select a time slot</p>}
-          </div>
-        </fieldset>
+        {slots.length > 1 && (
+          <fieldset>
+            <legend>Choose a time slot</legend>
+            <div className="choices">
+              {slots.map((s) => (
+                <Choice key={s.id} name="slot" value={s.id} checked={slot === s.id} onChange={() => { setSlot(s.id); setError(false) }} label={s.label} details={[s.time, s.dates]} />
+              ))}
+              {error && <p className="enroll-error" role="alert">Please select a time slot</p>}
+            </div>
+          </fieldset>
+        )}
 
         <button className="enroll-confirm">{saved ? 'Update' : 'Enroll'} · {priceOf(c, format)}</button>
       </form>

@@ -310,13 +310,12 @@ export const courses: Course[] = [
 
 export const coursesFor = (program: Slug) => courses.filter((c) => c.program === program)
 
-// The times a family can choose when enrolling: only the listed time for
-// reading, math, Python Beginner and Introduction to Java, and four weekend
-// times for every other class.
+// The times a family can choose when enrolling: four weekend times for research
+// classes, and only the listed time for every other class.
 export function slotsFor(c: Course) {
   const [day, hours] = c.time.split(' · ')
   const dates = c.time.slice(c.time.indexOf('Jan '))
-  const fixed = c.program === 'reading' || c.program === 'math' || c.id === 'python-beginner' || c.id === 'introduction-to-java'
+  const fixed = c.program !== 'research'
   const times = fixed
     ? [[day, hours.replace('–', ' – ')]]
     : ['Saturday', 'Sunday'].flatMap((d) => [[d, '2:00PM – 4:00PM'], [d, '4:00PM – 6:00PM']])
